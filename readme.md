@@ -75,7 +75,7 @@ Performed basic data quality checks to ensure the dataset was suitable for analy
 
 **Activities performed:**
 
-- Checked column data types and converted the InvoiceDate column from string to datetime format.
+- Checked column data types and converted the InvoiceDate  column from string to datetime format and Customer ID from float to int.
 - Identified and handled missing values in the Customer ID column.
 - Checked for duplicate records.
 - Filtered out invalid transactions with non-positive Quantity and Price values.
